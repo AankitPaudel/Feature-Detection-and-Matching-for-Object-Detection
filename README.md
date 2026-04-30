@@ -26,11 +26,11 @@ And these matching methods:
 
 ```text
 Feature-Detection-and-Matching-for-Object-Detection/
-├── images/
+├── images1/
 │   ├── master.jpg
 │   ├── varied_position.jpg
 │   └── different_environment.jpg
-├── output_images/
+├── output_images1/
 │   ├── SIFT_BF_image1.png
 │   ├── SIFT_FLANN_image1.png
 │   ├── SIFT_BF_image2.png
@@ -51,7 +51,7 @@ pip install -r requirements.txt
 
 ## How To Run
 
-Place the input images in the `images/` folder using these exact names:
+Place the input images in the `images1/` folder using these exact names:
 
 ```text
 master.jpg
@@ -65,33 +65,33 @@ Then run:
 python main.py
 ```
 
-The generated feature matching results will be saved in the `output_images/` folder.
+The generated feature matching results will be saved in the `output_images1/` folder.
 
 ## Example Results
 
 ### SIFT With Brute Force Matching
 
-![SIFT BF Image 1](output_images/SIFT_BF_image1.png)
+![SIFT BF Image 1](output_images1/SIFT_BF_image1.png)
 
-![SIFT BF Image 2](output_images/SIFT_BF_image2.png)
+![SIFT BF Image 2](output_images1/SIFT_BF_image2.png)
 
 ### SIFT With FLANN Matching
 
-![SIFT FLANN Image 1](output_images/SIFT_FLANN_image1.png)
+![SIFT FLANN Image 1](output_images1/SIFT_FLANN_image1.png)
 
-![SIFT FLANN Image 2](output_images/SIFT_FLANN_image2.png)
+![SIFT FLANN Image 2](output_images1/SIFT_FLANN_image2.png)
 
 ### ORB With Brute Force Matching
 
-![ORB BF Image 1](output_images/ORB_BF_image1.png)
+![ORB BF Image 1](output_images1/ORB_BF_image1.png)
 
-![ORB BF Image 2](output_images/ORB_BF_image2.png)
+![ORB BF Image 2](output_images1/ORB_BF_image2.png)
 
 ### BRISK With Brute Force Matching
 
-![BRISK BF Image 1](output_images/BRISK_BF_image1.png)
+![BRISK BF Image 1](output_images1/BRISK_BF_image1.png)
 
-![BRISK BF Image 2](output_images/BRISK_BF_image2.png)
+![BRISK BF Image 2](output_images1/BRISK_BF_image2.png)
 
 ## What The Code Does
 
@@ -110,4 +110,4 @@ The generated feature matching results will be saved in the `output_images/` fol
 
 ## Notes
 
-The `images/` folder should contain the input images before running the project. The `output_images/` folder will contain the generated result images that can be displayed in this README on GitHub.
+The `images1/` folder contains the input images. The `output_images1/` folder contains the generated result images displayed in this README on GitHub.

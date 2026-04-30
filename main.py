@@ -3,18 +3,18 @@ import numpy as np
 import os
 
 INPUT_IMAGES = {
-    "master": os.path.join("images", "master.jpg"),
-    "image1": os.path.join("images", "varied_position.jpg"),
-    "image2": os.path.join("images", "different_environment.jpg"),
+    "master": os.path.join("images1", "master.jpg"),
+    "image1": os.path.join("images1", "varied_position.jpg"),
+    "image2": os.path.join("images1", "different_environment.jpg"),
 }
-OUTPUT_FOLDER = "output_images"
+OUTPUT_FOLDER = "output_images1"
 
 
 def load_image(image_path):
     image = cv2.imread(image_path)
     if image is None:
         raise FileNotFoundError(
-            f"Could not load {image_path}. Make sure the image exists in the images folder."
+            f"Could not load {image_path}. Make sure the image exists in the input image folder."
         )
     return image
 
